@@ -923,6 +923,20 @@ function getGeneralPartners(lang) {
       url: 'https://tika.gov.tr/en/office/kazakhstan-astana-program-coordination-office/',
       src: '/assets/partner-tika.png',
       logoClass: 'tika-logo'
+    },
+    {
+      name: 'Accelerate Prosperity',
+      alt: 'Accelerate Prosperity',
+      url: 'https://accelerateprosperity.org/',
+      src: '/assets/partner-accelerate.png',
+      logoClass: 'accelerate-logo'
+    },
+    {
+      name: lang === 'en' ? 'Switzerland' : 'Швейцария',
+      alt: lang === 'en' ? 'Switzerland' : 'Швейцария',
+      url: '',
+      src: '/assets/partner-switzerland.png',
+      logoClass: 'switzerland-logo'
     }
   ];
 }
@@ -1246,20 +1260,6 @@ function getParticipantPartners(lang) {
       url: 'https://wefund.cc/',
       src: '/assets/partner-wefund.png',
       logoClass: 'part-logo-wefund'
-    },
-    {
-      name: 'Accelerate Prosperity',
-      alt: 'Accelerate Prosperity',
-      url: 'https://accelerateprosperity.org/',
-      src: '/assets/partner-accelerate.png',
-      logoClass: 'part-logo-accelerate'
-    },
-    {
-      name: lang === 'en' ? 'Switzerland' : 'Швейцария',
-      alt: lang === 'en' ? 'Switzerland' : 'Швейцария',
-      url: '',
-      src: '/assets/partner-switzerland.png',
-      logoClass: 'part-logo-switzerland'
     }
   ];
 }
