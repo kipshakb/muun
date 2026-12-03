@@ -937,6 +937,15 @@ function getGeneralPartners(lang) {
       url: '',
       src: '/assets/partner-switzerland.png',
       logoClass: 'switzerland-logo'
+    },
+    {
+      name: 'onoi marketing agency',
+      alt: 'onoi marketing agency',
+      url: '',
+      src: '/assets/partner-onoi.png',
+      logoClass: 'onoi-logo',
+      // Белый логотип — на тёмной плашке, иначе не виден на белой панели
+      darkBadge: 'background:#0c172d;border-radius:16px;padding:8px 12px;width:100%;height:100%;display:flex;align-items:center;justify-content:center;box-sizing:border-box;'
     }
   ];
 }
